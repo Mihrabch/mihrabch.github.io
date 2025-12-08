@@ -4,10 +4,11 @@
     <title>Research | Mihrab Chowdhury</title>
     <link rel="stylesheet" href="style.css">
 
-    <!-- Font Awesome for Icons -->
+    <!-- FontAwesome Icons -->
     <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
 
     <style>
+        /* Banner */
         .banner {
             width: 100%;
             border-radius: 10px;
@@ -15,6 +16,7 @@
             box-shadow: 0 0 10px rgba(0,0,0,0.1);
         }
 
+        /* Grid */
         .grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -22,33 +24,65 @@
             margin-top: 30px;
         }
 
+        /* Base Card Style */
         .card {
             background: #ffffff;
-            border-radius: 10px;
+            border-radius: 12px;
             padding: 20px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.08);
-            transition: 0.2s ease-in-out;
+            box-shadow: 0 0 12px rgba(0,0,0,0.08);
+            transition: 0.25s ease-in-out;
+            border-left: 8px solid #ccc;
         }
 
         .card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-6px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
         }
 
         .card-icon {
             font-size: 42px;
-            color: #2b6cb0;
             margin-bottom: 10px;
         }
 
         summary {
             cursor: pointer;
             font-weight: bold;
-            color: #2b6cb0;
             margin-top: 10px;
         }
 
-        details {
-            margin-top: 8px;
+        /* THEME COLORS */
+
+        /* Green – Wildlife & Environment */
+        .green {
+            border-left-color: #2f855a;
+        }
+        .green .card-icon {
+            color: #2f855a;
+        }
+        .green summary {
+            color: #2f855a;
+        }
+
+        /* Blue – Infectious Disease & Forecasting */
+        .blue {
+            border-left-color: #2b6cb0;
+        }
+        .blue .card-icon {
+            color: #2b6cb0;
+        }
+        .blue summary {
+            color: #2b6cb0;
+        }
+
+        /* Orange – Machine Learning & Health Analytics */
+        .orange {
+            border-left-color: #dd6b20;
+        }
+        .orange .card-icon {
+            color: #dd6b20;
+        }
+        .orange summary {
+            color: #dd6b20;
         }
     </style>
 </head>
@@ -70,71 +104,72 @@
 
 <div class="container">
 
-    <!-- Banner Image -->
+    <!-- Banner -->
     <img src="research_banner.png" class="banner" alt="Research Banner">
 
-    <h2>Research Areas</h2>
+    <h2>Research Themes</h2>
 
-    <!-- 3-Column Modern Grid -->
     <div class="grid">
 
-        <!-- CARD 1 -------------------------------------------------------------->
-        <div class="card">
+        <!-- GREEN CARD ---------------------------------------------------------------->
+        <div class="card green">
             <div class="card-icon"><i class="fas fa-frog"></i></div>
             <h3>Wildlife & Environmental Pathogens</h3>
+
             <p>
-                Data-driven models of fungal disease in wildlife, integrating empirical parameters, 
-                dose-response data, and ecological structure.
+                Data-driven ecological models to understand fungal pathogen dynamics, extinction risks, 
+                and environmental transmission in wildlife systems.
             </p>
 
             <details>
                 <summary>More</summary>
                 <p>
-                    I develop mechanistic models for pathogens such as Bsal using multi-stage and hybrid 
-                    dynamical systems. These frameworks incorporate laboratory data on transmission, mortality, 
-                    and temperature-dependent processes to assess extinction risks, persistence, and long-term 
-                    ecological impacts.  
-                    :contentReference[oaicite:0]{index=0}
+                    My work integrates empirical laboratory measurements, dose-response functions, and 
+                    multi-stage dynamical systems to study how pathogens such as Bsal propagate through 
+                    salamander populations. These models quantify temperature effects, environmental 
+                    reservoirs, and life-stage transitions to guide conservation strategies.
                 </p>
             </details>
         </div>
 
-        <!-- CARD 2 -------------------------------------------------------------->
-        <div class="card">
+        <!-- BLUE CARD ----------------------------------------------------------------->
+        <div class="card blue">
             <div class="card-icon"><i class="fas fa-virus"></i></div>
             <h3>Infectious Disease Forecasting & Public Health Modeling</h3>
+
             <p>
-                Combining epidemiological models, surveillance data, and ML to forecast transmission and 
-                evaluate intervention strategies.
+                Integrating epidemiological models with clinical, vaccination, and wastewater data to 
+                forecast disease trends and evaluate interventions.
             </p>
 
             <details>
                 <summary>More</summary>
                 <p>
-                    I create SEIR-type and variant-weighted models calibrated to clinical, vaccination, and 
-                    wastewater datasets. My work includes spatial Rₜ estimation using Bayesian INLA, 
-                    hospitalization forecasting using RNA loads, and optimal vaccine allocation modeling.  
-                    :contentReference[oaicite:1]{index=1}
+                    I build SEIR-type frameworks, variant-weighted models, and spatial Rₜ estimation 
+                    systems using Bayesian INLA. My data-informed work includes optimal vaccine allocation, 
+                    wastewater-based hospitalization forecasting, and early detection of spatial disease 
+                    hotspots.
                 </p>
             </details>
         </div>
 
-        <!-- CARD 3 -------------------------------------------------------------->
-        <div class="card">
+        <!-- ORANGE CARD --------------------------------------------------------------->
+        <div class="card orange">
             <div class="card-icon"><i class="fas fa-brain"></i></div>
             <h3>Machine Learning for Health & Behavioral Data</h3>
+
             <p>
-                ML frameworks for risk prediction, imbalanced data handling, and integrating socioeconomic 
-                and clinical features.
+                AI-driven risk prediction models for public health datasets, with a focus on imbalanced 
+                data, interpretability, and population-level insights.
             </p>
 
             <details>
                 <summary>More</summary>
                 <p>
-                    I develop predictive models for diabetes and youth suicide risk using large-scale behavioral 
-                    and clinical datasets. My research emphasizes model interpretability, data augmentation, 
-                    and identification of actionable risk factors for population health.  
-                    :contentReference[oaicite:2]{index=2}
+                    I develop machine-learning models for predicting diabetes and youth suicide risk using 
+                    large-scale behavioral and clinical datasets. My work emphasizes feature integration, 
+                    data augmentation, socioeconomic covariates, and robust model evaluation to improve 
+                    actionable risk assessment.
                 </p>
             </details>
         </div>
@@ -142,15 +177,14 @@
     </div>
 
     <hr style="margin-top:40px;">
-
+    
     <h3>Google Scholar</h3>
     <p>
         <a href="https://scholar.google.com/" target="_blank">
-            Visit My Google Scholar Profile
+            Visit my Google Scholar Profile
         </a>
-        <!-- Replace with your own Scholar link -->
+        <!-- Replace with your actual link -->
     </p>
-
 </div>
 
 </body>
