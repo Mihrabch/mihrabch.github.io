@@ -67,5 +67,33 @@ h2 {
     margin-bottom: 6px;
 }
 
+/* Layout for profile picture left and text right */
+.profile-layout {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Left column for the image */
+.profile-left {
+    flex: 0 0 200px;
+}
+
+/* Right column for text */
+.profile-right {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* Make the profile image square (recommended) */
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;   /* square with soft edges */
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+
 
 
