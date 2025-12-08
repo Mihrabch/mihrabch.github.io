@@ -3,6 +3,54 @@
 <head>
     <title>Research | Mihrab Chowdhury</title>
     <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome for Icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <style>
+        .banner {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.08);
+            transition: 0.2s ease-in-out;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-icon {
+            font-size: 42px;
+            color: #2b6cb0;
+            margin-bottom: 10px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #2b6cb0;
+            margin-top: 10px;
+        }
+
+        details {
+            margin-top: 8px;
+        }
+    </style>
 </head>
 
 <body>
@@ -22,39 +70,88 @@
 
 <div class="container">
 
+    <!-- Banner Image -->
+    <img src="research_banner.png" class="banner" alt="Research Banner">
+
     <h2>Research Areas</h2>
-    <ul>
-        <li>Vector-borne Disease Modeling (mosquitoes, ticks)</li>
-        <li>Environmental and Dose-Dependent Transmission Dynamics</li>
-        <li>Wastewater-Based Epidemiology & Public Health Forecasting</li>
-        <li>Climate-Driven Ecological and Epidemiological Dynamics</li>
-        <li>Machine Learning in Epidemiology and Public Health</li>
-        <li>Mathematical Modeling of Amphibian Fungal Pathogens</li>
-    </ul>
 
-    <h2>Selected Research Projects</h2>
+    <!-- 3-Column Modern Grid -->
+    <div class="grid">
 
-    <h3>Temperature-Dependent Vector Competition Modeling</h3>
+        <!-- CARD 1 -------------------------------------------------------------->
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-frog"></i></div>
+            <h3>Wildlife & Environmental Pathogens</h3>
+            <p>
+                Data-driven models of fungal disease in wildlife, integrating empirical parameters, 
+                dose-response data, and ecological structure.
+            </p>
+
+            <details>
+                <summary>More</summary>
+                <p>
+                    I develop mechanistic models for pathogens such as Bsal using multi-stage and hybrid 
+                    dynamical systems. These frameworks incorporate laboratory data on transmission, mortality, 
+                    and temperature-dependent processes to assess extinction risks, persistence, and long-term 
+                    ecological impacts.  
+                    :contentReference[oaicite:0]{index=0}
+                </p>
+            </details>
+        </div>
+
+        <!-- CARD 2 -------------------------------------------------------------->
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-virus"></i></div>
+            <h3>Infectious Disease Forecasting & Public Health Modeling</h3>
+            <p>
+                Combining epidemiological models, surveillance data, and ML to forecast transmission and 
+                evaluate intervention strategies.
+            </p>
+
+            <details>
+                <summary>More</summary>
+                <p>
+                    I create SEIR-type and variant-weighted models calibrated to clinical, vaccination, and 
+                    wastewater datasets. My work includes spatial Rₜ estimation using Bayesian INLA, 
+                    hospitalization forecasting using RNA loads, and optimal vaccine allocation modeling.  
+                    :contentReference[oaicite:1]{index=1}
+                </p>
+            </details>
+        </div>
+
+        <!-- CARD 3 -------------------------------------------------------------->
+        <div class="card">
+            <div class="card-icon"><i class="fas fa-brain"></i></div>
+            <h3>Machine Learning for Health & Behavioral Data</h3>
+            <p>
+                ML frameworks for risk prediction, imbalanced data handling, and integrating socioeconomic 
+                and clinical features.
+            </p>
+
+            <details>
+                <summary>More</summary>
+                <p>
+                    I develop predictive models for diabetes and youth suicide risk using large-scale behavioral 
+                    and clinical datasets. My research emphasizes model interpretability, data augmentation, 
+                    and identification of actionable risk factors for population health.  
+                    :contentReference[oaicite:2]{index=2}
+                </p>
+            </details>
+        </div>
+
+    </div>
+
+    <hr style="margin-top:40px;">
+
+    <h3>Google Scholar</h3>
     <p>
-        Developing a temperature-driven vector-host model to understand how competition between
-        <i>Aedes aegypti</i> and <i>Aedes albopictus</i> shapes disease spread, spatial distribution,
-        and intervention strategies.
-    </p>
-
-    <h3>Wastewater-Based COVID-19 Hospitalization Forecasting</h3>
-    <p>
-        Machine learning and statistical modeling to predict localized hospitalizations using SARS-CoV-2
-        RNA concentrations from wastewater, integrating Poisson regression, Random Forest, and INLA-based
-        spatiotemporal modeling.
-    </p>
-
-    <h3>Dose-Dependent Transmission in Wildlife Systems</h3>
-    <p>
-        Developing innovative exposure-dependent transmission models for <i>Batrachochytrium
-        salamandrivorans</i> (Bsal) to understand environmental reservoirs, multi-pathway transmission, and
-        conditions for persistence.
+        <a href="https://scholar.google.com/" target="_blank">
+            Visit My Google Scholar Profile
+        </a>
+        <!-- Replace with your own Scholar link -->
     </p>
 
 </div>
+
 </body>
 </html>
