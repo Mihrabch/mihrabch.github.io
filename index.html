@@ -3,12 +3,52 @@
 <head>
     <title>Mihrab Chowdhury | Mathematical Biology</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .profile-pic {
+            width: 170px;
+            border-radius: 50%;
+            display: block;
+            margin: 0 auto 15px auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.15);
+        }
+
+        .icon-bar {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .icon-bar a {
+            margin: 0 12px;
+            font-size: 28px;
+            color: #2b6cb0;
+            text-decoration: none;
+        }
+
+        .banner-img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 25px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-box {
+            background: #f1f5fa;
+            padding: 18px;
+            margin-top: 25px;
+            border-radius: 8px;
+            border-left: 5px solid #2b6cb0;
+        }
+    </style>
+
+    <!-- Icons via FontAwesome CDN -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
+
 <header>
     <h1>Mihrab Chowdhury</h1>
-    <p class="subtitle">Mathematical Biology • Infectious Disease Modeling • Ecological Dynamics</p>
+    <p class="subtitle">Mathematical Biology • Disease Ecology • Data-Driven Modeling</p>
 </header>
 
 <nav>
@@ -21,17 +61,46 @@
 </nav>
 
 <div class="container">
-    <img src="Profile Picture.png" alt="Profile Photo"
-         style="width:180px; border-radius:50%; display:block; margin:auto; margin-bottom:25px;">
+
+    <!-- Profile Photo -->
+    <img src="Profile Picture.png" class="profile-pic" alt="Mihrab Chowdhury">
+
+    <!-- Social Links -->
+    <div class="icon-bar">
+        <a href="mailto:mohammc@vt.edu" title="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/mihrabchowdhury" target="_blank" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://github.com/mihrabch" target="_blank" title="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+    </div>
 
     <h2>Welcome</h2>
     <p>
-        I am a Visiting Assistant Professor in the Department of Mathematics at Virginia Tech.
-        My research spans mathematical biology, dynamical systems, disease ecology, vector-borne disease
-        modeling, and wastewater-based epidemiology. I integrate mathematical modeling, data-driven methods,
-        and machine learning to study infectious diseases and ecological systems, with applications to
-        public health, environmental surveillance, and wildlife disease management.
+        I am a Visiting Assistant Professor in the Department of Mathematics at Virginia Tech. 
+        My work integrates mathematical biology, dynamical systems, and machine learning to study 
+        infectious diseases, vector-borne pathogens, climate-driven ecological dynamics, and 
+        wastewater-based epidemiology.  
+        
+        I aim to bridge theory and data to generate actionable insights that support public health, 
+        conservation biology, and predictive modeling in complex biological systems.
     </p>
+
+    <!-- Mathematical Biology Banner Image -->
+    <img src="research_banner.jpg" class="banner-img" alt="Mathematical Biology & Data-Driven Modeling">
+
+    <!-- Contact Section -->
+    <div class="contact-box">
+        <h3>Contact</h3>
+        <p><strong>Email:</strong> mohammc@vt.edu</p>
+        <p><strong>Location:</strong> Blacksburg, Virginia, USA</p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/mihrabch">github.com/mihrabch</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mihrabchowdhury">linkedin.com/in/mihrabchowdhury</a></p>
+    </div>
+
 </div>
 </body>
 </html>
