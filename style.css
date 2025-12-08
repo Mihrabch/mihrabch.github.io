@@ -87,12 +87,13 @@ h2 {
 
 /* Make the profile image square (recommended) */
 .profile-pic {
-    width: 180px;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 8px;   /* square with soft edges */
+    width: 220px;        /* horizontal size */
+    height: 280px;       /* vertical size */
+    object-fit: cover;   /* prevents distortion */
+    border-radius: 6px;  /* soft corners (set to 0 for sharp corners) */
     box-shadow: 0 0 10px rgba(0,0,0,0.15);
 }
+
 
 /* Full-width top banner */
 .top-banner img {
@@ -109,6 +110,7 @@ h2 {
 .designation {
     color: #000000; /* black */
 }
+
 
 
 
