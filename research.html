@@ -1,193 +1,89 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Research | Mihrab Chowdhury</title>
-    <link rel="stylesheet" href="style.css">
+<div class="grid">
 
-    <!-- FontAwesome Icons -->
-    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- GREEN THEME ----------------------------------------------------------->
+    <div class="card green">
+        <div class="card-icon"><i class="fas fa-frog"></i></div>
+        <h3>Wildlife & Environmental Pathogens</h3>
 
-    <style>
-        .banner {
-            width: 100%;
-            border-radius: 10px;
-            margin-bottom: 25px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
+        <p>
+            Data-driven ecological models of fungal pathogens, including life-stage disease
+            dynamics, environmental reservoirs, and dose-dependent transmission.
+        </p>
 
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 25px;
-            margin-top: 30px;
-        }
-
-        .card {
-            background: #ffffff;
-            border-radius: 12px;
-            padding: 20px;
-            box-shadow: 0 0 12px rgba(0,0,0,0.08);
-            transition: 0.25s ease-in-out;
-            border-left: 8px solid #ccc;
-        }
-
-        .card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-        }
-
-        .card-icon {
-            font-size: 42px;
-            margin-bottom: 10px;
-        }
-
-        summary {
-            cursor: pointer;
-            font-weight: bold;
-            margin-top: 10px;
-        }
-
-        /* Theme Colors */
-        .green { border-left-color: #2f855a; }
-        .green .card-icon, .green summary { color: #2f855a; }
-
-        .blue { border-left-color: #2b6cb0; }
-        .blue .card-icon, .blue summary { color: #2b6cb0; }
-
-        .orange { border-left-color: #dd6b20; }
-        .orange .card-icon, .orange summary { color: #dd6b20; }
-
-        .pub-list {
-            font-size: 0.95em;
-            margin-top: 10px;
-        }
-
-        .pub-list li {
-            margin-bottom: 6px;
-        }
-    </style>
-</head>
-
-<body>
-
-<header>
-    <h1>Research</h1>
-</header>
-
-<nav>
-    <a href="index.html">Home</a>
-    <a href="research.html">Research</a>
-    <a href="publications.html">Publications</a>
-    <a href="cv.html">CV</a>
-    <a href="teaching.html">Teaching</a>
-    <a href="contact.html">Contact</a>
-</nav>
-
-<div class="container">
-
-    <img src="research_banner.png" class="banner" alt="Research Banner">
-
-    <h2>Research Themes</h2>
-
-    <div class="grid">
-
-        <!-- GREEN THEME ----------------------------------------------------------->
-        <div class="card green">
-            <div class="card-icon"><i class="fas fa-frog"></i></div>
-            <h3>Wildlife & Environmental Pathogens</h3>
-
+        <details>
+            <summary>More</summary>
             <p>
-                Data-driven ecological models of fungal pathogens, including life-stage disease
-                dynamics, environmental reservoirs, and dose-dependent transmission.
+                I integrate laboratory data—contact rates, mortality, shedding, and temperature 
+                responses—into mechanistic models for Bsal. My frameworks quantify extinction risk,
+                environmental persistence, and seasonal population dynamics.  
             </p>
 
-            <details>
-                <summary>More</summary>
-                <p>
-                    My work integrates empirical data—contact rates, mortality, shedding,
-                    temperature responses—into mechanistic models for <i>Batrachochytrium
-                    salamandrivorans</i> (Bsal). These models quantify disease persistence,
-                    extinction risk, and seasonal population dynamics across multiple life stages.
-                </p>
-
-                <h4>Representative Publications</h4>
-                <ul class="pub-list">
-                    <li>Chowdhury MMU et al. <i>Fungal pathogen transmission dynamics in North American salamanders</i>, Ecological Modelling, 2025.</li>
-                    <li>Chowdhury MMU et al. <i>When Dose Matters: Linking Exposure, Environment, and Epidemic Persistence</i> (In Prep.)</li>
-                </ul>
-            </details>
-        </div>
-
-        <!-- BLUE THEME ----------------------------------------------------------->
-        <div class="card blue">
-            <div class="card-icon"><i class="fas fa-virus"></i></div>
-            <h3>Infectious Disease Forecasting & Public Health Modeling</h3>
-
-            <p>
-                Data-informed SEIR models, spatial forecasting, and wastewater analytics to support
-                real-time public health decision-making.
-            </p>
-
-            <details>
-                <summary>More</summary>
-                <p>
-                    I develop SEIR-type models for vaccine allocation, variant-weighted transmission,
-                    and mobile-clinic intervention planning. My work also includes spatial Rₜ prediction
-                    using Bayesian INLA and wastewater-based forecasting using RNA concentration,
-                    demographic covariates, and machine learning.
-                </p>
-
-                <h4>Representative Publications</h4>
-                <ul class="pub-list">
-                    <li>Islam MR, Oraby T, McCombs A, Chowdhury MMU, et al. <i>Evaluation of the U.S. COVID-19 vaccine allocation strategy</i>, PLoS ONE.</li>
-                    <li>Chowdhury MMU et al. <i>Incorporating mutational landscape & case-dependent vaccination rates</i>, Infectious Disease Modelling, 2022.</li>
-                    <li>Hossain MS, Goyal R, Martin NK, DeGruttola V, Chowdhury MMU, McMahan C, Rennert L. <i>Flexible framework for local-level estimation of Rₜ</i>, BMC Med Res Methodol, 2025.</li>
-                    <li>Tabassum N, Chowdhury MMU et al. <i>Wastewater-Based Machine Learning Approach for Hospitalization Forecasting</i> (In Review).</li>
-                </ul>
-            </details>
-        </div>
-
-        <!-- ORANGE THEME --------------------------------------------------------->
-        <div class="card orange">
-            <div class="card-icon"><i class="fas fa-brain"></i></div>
-            <h3>Machine Learning for Health & Behavioral Data</h3>
-
-            <p>
-                ML models for risk prediction using clinical, behavioral, and socioeconomic datasets,
-                with emphasis on imbalanced data and interpretable features.
-            </p>
-
-            <details>
-                <summary>More</summary>
-                <p>
-                    I apply ML frameworks to diabetes risk prediction, suicide-risk modeling, and
-                    population-level health analytics. My work focuses on combining structured health
-                    data with augmentation methods to improve prediction accuracy and model robustness.
-                </p>
-
-                <h4>Representative Publications</h4>
-                <ul class="pub-list">
-                    <li>Chowdhury MMU, Ayon RS, Hossain MS. <i>Machine learning for diabetes diagnosis using class-imbalanced BRFSS data</i>, Healthcare Analytics, 2024.</li>
-                    <li>Chowdhury MMU, Tabassum N, Ayon RS. <i>Suicide Risk Prediction Using Behavioral Data</i> (In Prep.).</li>
-                </ul>
-            </details>
-        </div>
-
+            <h4>Representative Publications</h4>
+            <ul class="pub-list">
+                <li>Chowdhury MMU et al. <i>Fungal pathogen transmission dynamics in North American salamanders</i>, Ecological Modelling, 2025.</li>
+                <li>Chowdhury MMU et al. <i>When Dose Matters: Linking Exposure, Environment, and Epidemic Persistence</i> (In Prep.)</li>
+            </ul>
+        </details>
     </div>
 
-    <hr style="margin-top:40px;">
+    <!-- BLUE THEME ----------------------------------------------------------->
+    <div class="card blue">
+        <div class="card-icon"><i class="fas fa-virus"></i></div>
+        <h3>Infectious Disease Forecasting & Public Health</h3>
 
-    <h3>Google Scholar</h3>
-<p>
-    <a href="https://scholar.google.com/citations?user=ZbVWu8wAAAAJ&hl=en" target="_blank">
-        Visit My Google Scholar Profile
-    </a>
-</p>
+        <p>
+            Epidemiological models combined with surveillance, vaccination, and wastewater data to
+            forecast disease burden and evaluate interventions.
+        </p>
 
+        <details>
+            <summary>More</summary>
+            <p>
+                I develop data-informed SEIR models for optimal vaccine allocation, variant-weighted
+                transmission dynamics, spatial Rₜ estimation using INLA, and wastewater-based
+                hospitalization forecasting using machine learning.
+            </p>
 
-</div>
+            <h4>Representative Publications</h4>
+            <ul class="pub-list">
+                <li>Islam MR, Oraby T, McCombs A, Chowdhury MMU, et al. <i>Evaluation of the U.S. COVID-19 vaccine allocation strategy</i>, PLoS ONE.</li>
+                <li>Chowdhury MMU et al. <i>Mutational landscape & case-dependent vaccination rates</i>, Infectious Disease Modelling, 2022.</li>
+                <li>Hossain MS, Goyal R, Martin NK, DeGruttola V, Chowdhury MMU, McMahan C, Rennert L. <i>Local-level estimation of Rₜ</i>, BMC Med Res Methodol, 2025.</li>
+                <li>Tabassum N, Chowdhury MMU et al. <i>Wastewater-Based Hospitalization Forecasting</i> (In Review).</li>
+            </ul>
+        </details>
+    </div>
 
-</body>
-</html>
+    <!-- ORANGE THEME --------------------------------------------------------->
+    <div class="card orange">
+        <div class="card-icon"><i class="fas fa-brain"></i></div>
+        <h3>Machine Learning for Health & Behavioral Data</h3>
 
+        <p>
+            AI-driven risk prediction using clinical, socioeconomic, and behavioral data, with a focus
+            on imbalanced data and interpretability.
+        </p>
 
+        <details>
+            <summary>More</summary>
+            <p>
+                I develop ML frameworks for diabetes risk prediction, youth suicide-risk modeling, and
+                population-level analytics. My work integrates diverse data sources and uses data
+                augmentation to improve model performance.
+            </p>
+
+            <h4>Representative Publications</h4>
+            <ul class="pub-list">
+                <li>Chowdhury MMU, Ayon RS, Hossain MS. <i>Machine learning for diabetes diagnosis using class-imbalanced BRFSS data</i>, Healthcare Analytics, 2024.</li>
+                <li>Chowdhury MMU, Tabassum N, Ayon RS. <i>Suicide Risk Prediction Using Behavioral Data</i> (In Prep.).</li>
+            </ul>
+        </details>
+    </div>
+
+    <!-- RED THEME (NEW) ------------------------------------------------------->
+    <div class="card red">
+        <div class="card-icon"><i class="fas fa-mosquito"></i></div>
+        <h3>Vector-Borne Disease Modeling</h3>
+
+        <p>
+            Temperature-dependent and s
